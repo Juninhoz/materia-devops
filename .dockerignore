@@ -4,3 +4,6 @@ log/*
 tmp/*
 storage/*
 node_modules
+/.env*
+/config/*.key
+/.neon
